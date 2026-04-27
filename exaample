@@ -1,0 +1,46 @@
+[
+  {
+    "name": "Ren",
+    "email": "rennnnn@gmail.com",
+    "birthday": "2001-12-10",
+    "group": "friends",
+    "phones": [
+      {
+        "number": "+1133445566",
+        "type": "work"
+      },
+      {
+        "number": "+1234321",
+        "type": "work"
+      },
+      {
+        "number": "+1111111111",
+        "type": "mobile"
+      }
+    ]
+  },
+  {
+    "name": "name1",
+    "email": null,
+    "birthday": null,
+    "group": null,
+    "phones": [
+      {
+        "number": "+111111111111111",
+        "type": "home"
+      }
+    ]
+  },
+  {
+    "name": "name2",
+    "email": null,
+    "birthday": null,
+    "group": null,
+    "phones": [
+      {
+        "number": "+222222222222222",
+        "type": "mobile"
+      }
+    ]
+  }
+]
